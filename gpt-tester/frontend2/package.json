@@ -1,0 +1,29 @@
+{
+  "name": "frontend2",
+  "module": "index.ts",
+  "type": "module",
+  "devDependencies": {
+    "@tailwindcss/typography": "^0.5.13",
+    "@types/bun": "latest",
+    "daisyui": "^4.12.2",
+    "react-markdown": "^9.0.1",
+    "rehype-katex": "^7.0.0",
+    "remark-math": "^6.0.0",
+    "socket.io-client": "^4.7.5",
+    "tailwindcss": "^3.4.4",
+    "use-immer": "^0.10.0"
+  },
+  "peerDependencies": {
+    "typescript": "^5.0.0"
+  },
+  "dependencies": {
+    "chart.js": "^4.4.3",
+    "clsx": "^2.1.1",
+    "react": "^18.3.1",
+    "react-chartjs-2": "^5.2.0",
+    "react-dom": "^18.3.1",
+    "react-icons": "^5.2.1",
+    "react-router-dom": "^6.26.1",
+    "vite": "^5.3.1"
+  }
+}

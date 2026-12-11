@@ -1,0 +1,9 @@
+{
+    "execMap": {
+        "ts": "bun run"
+    },
+    "watch": [
+        "src",
+        "index.ts"
+    ]
+}

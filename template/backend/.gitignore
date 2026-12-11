@@ -1,0 +1,6 @@
+node_modules
+tmp/audio
+dist
+.env
+.env.*
+out/

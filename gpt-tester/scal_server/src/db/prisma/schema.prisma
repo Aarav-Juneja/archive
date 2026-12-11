@@ -1,0 +1,93 @@
+datasource db {
+    provider = "sqlite"
+    url      = "file:./dev.db"
+}
+
+generator client {
+    provider = "prisma-client-js"
+}
+
+model User {
+    id       Int       @id @default(autoincrement())
+    email    String    @unique
+    name     String?
+    passHash String
+    tests    Test[]
+    TestRun  TestRun[]
+}
+
+model Corpus {
+    id          Int     @id @default(autoincrement())
+    name        String
+    description String?
+    tests       Test[]
+}
+
+model Test {
+    id          Int        @id @default(autoincrement())
+    name        String
+    description String?
+    // User who created the test
+    createdBy   User       @relation(fields: [createdById], references: [id])
+    createdById Int
+    // Question
+    questions   Question[]
+
+    tests TestRun[]
+
+    // Parent corpus
+    Corpus   Corpus? @relation(fields: [corpusId], references: [id])
+    corpusId Int?
+}
+
+model Question {
+    id       Int    @id @default(autoincrement())
+    test     Test   @relation(fields: [testId], references: [id])
+    testId   Int
+    question String
+
+    correctAnswerId Int
+    answers         Answer[]
+    Responses       Responses[]
+}
+
+model Answer {
+    id         Int         @id @default(autoincrement())
+    question   Question    @relation(fields: [questionId], references: [id])
+    questionId Int
+    answer     String
+    Responses  Responses[]
+}
+
+model TestRun {
+    id Int @id @default(autoincrement())
+
+    user   User? @relation(fields: [userId], references: [id])
+    userId Int? // User who ran the test - could be optional
+
+    test   Test @relation(fields: [testId], references: [id])
+    testId Int
+
+    responseText String @default("")
+
+    AIModelsTested AIModel[]
+    date           DateTime
+    Responses      Responses[]
+}
+
+model Responses {
+    id               Int      @id @default(autoincrement())
+    testRun          TestRun  @relation(fields: [testRunId], references: [id])
+    testRunId        Int
+    question         Question @relation(fields: [questionId], references: [id])
+    questionId       Int
+    selectedAnswer   Answer   @relation(fields: [selectedAnswerId], references: [id])
+    selectedAnswerId Int
+}
+
+model AIModel {
+    id       Int       @id @default(autoincrement())
+    name     String    @unique
+    // Computed at runtime
+    testRuns TestRun[]
+}

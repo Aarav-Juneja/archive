@@ -1,0 +1,16 @@
+{
+    "attributes": [
+        {
+        "trait_type": "League",
+        "value": "NFL"
+        },
+        {
+        "trait_type": "Conference",
+        "value": "AFC West"
+        }
+    ],
+    "description": "The world's best football team.",
+    "image": "https://gateway.pinata.cloud/ipfs/QmXq5gxCG98NSxzjv6VCT1TmRVM3qJWGyxhpLtceHq3jV5",
+    "name": "patriots"
+}
+  

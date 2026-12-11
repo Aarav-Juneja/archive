@@ -1,0 +1,21 @@
+{
+  "name": "nfts",
+  "version": "1.0.0",
+  "description": "I am going to make some NFTs",
+  "main": "app.js",
+  "keywords": [
+    "nft"
+  ],
+  "author": "Aarav Juneja",
+  "license": "ISC",
+  "devDependencies": {
+    "@nomiclabs/hardhat-ethers": "^2.0.3",
+    "@nomiclabs/hardhat-etherscan": "^3.0.0",
+    "hardhat": "^2.8.0"
+  },
+  "dependencies": {
+    "@alch/alchemy-web3": "^1.1.9",
+    "@openzeppelin/contracts": "^4.4.1",
+    "dotenv": "^10.0.0"
+  }
+}

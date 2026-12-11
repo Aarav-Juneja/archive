@@ -1,0 +1,5 @@
+root = "";
+
+func_call = identifier, string;
+identifier = /[a-zA-Z][a-zA-Z]*/
+

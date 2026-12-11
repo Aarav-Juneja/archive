@@ -1,0 +1,8 @@
+program = statement, ";" | "\n";
+statement = assignment;
+assignment = identifier, "=", expression;
+identifier = [a-zA-Z_], { [a-zA-Z0-9_] };
+expression = term, { ("+" | "-"), term };
+operator = "+", | "-";
+term = factor, { ("*" | "/"), factor };
+factor = number | identifier | "(", expression, ")";

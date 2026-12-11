@@ -1,0 +1,16 @@
+{
+  "name": "tmp_server",
+  "module": "index.ts",
+  "type": "module",
+  "devDependencies": {
+    "@types/bun": "latest"
+  },
+  "peerDependencies": {
+    "typescript": "^5.0.0"
+  },
+  "dependencies": {
+    "@bull-board/api": "^6.7.7",
+    "@bull-board/express": "^6.7.7",
+    "bullmq": "^5.41.2"
+  }
+}

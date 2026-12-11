@@ -1,0 +1,28 @@
+{
+    "title": "Papa the great",
+    "type": "Happy Birthday!",
+    "properties": {
+        "name": "Papa",
+        "description": "The best papa who gives cake pops, technology, and everything in the universe.",
+        "image": "https://gateway.pinata.cloud/ipfs/QmcSPVkbAC1pYQD6md4PyY6v324vWFWDScyMrwp4ftHyqr"
+    },
+    "traits": [{
+        "trait": "Hardworking",
+        "details": "He does a lot of work. - Nikki"
+    }, {
+        "trait": "Fun",
+        "details": "He takes all over the place - Richie"
+    }, {
+        "trait": "Funny",
+        "details": "He always slaps my butt. - Nikki"
+    }, {
+        "trait": "Awesome",
+        "details": "He takes us to golf and gives us starbucks - Richie"
+    }, {
+        "trait": "Smart",
+        "details": "He understands Nft talk(like this) - Richie"
+    }, {
+        "trait": "Coo Coo Crazy",
+        "details": "He just is - Nikki"
+    }]
+}
